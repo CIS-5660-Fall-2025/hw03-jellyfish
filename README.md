@@ -1,68 +1,33 @@
 # Procedural Jellyfish
 
-## Project Overview
-In this homework, you'll create a procedural jellyfish using Houdini. This will give you a chance to dig into procedural modeling, as well as some simulation. Here is a breakdown of the different jellyfish parts you'll be putting together:
+## Render (base material)
+https://github.com/user-attachments/assets/70506fce-6eea-45bf-8cf6-644d48fca5bd
 
-<img height="500" alt="Jellyfish Parts" src="/assets/JellyfishParts.png">
+
+## Project Overview
+I created a procedural jellyfish using Houdini. 
+
+## Bell <br>
+Followed this tutorial: https://www.youtube.com/watch?v=J3X8BB0yNRE
+<img width="707" height="624" alt="image" src="https://github.com/user-attachments/assets/e91ea436-cf52-449a-b464-c7ebdb9d34d9" />
+
+## Arms <br>
+Followed this tutorial: https://www.youtube.com/watch?v=A_oNXqx8XH4
+<img width="765" height="683" alt="image" src="https://github.com/user-attachments/assets/239eac5d-7fa1-40bd-bc77-ab278c389e9e" />
+
+## Veins <br>
+Made use of the 'Find Shortest Path' node in Houdini to create vein-like objects for my jellyfish bell.
+<img width="740" height="625" alt="image" src="https://github.com/user-attachments/assets/0e40cbc3-e259-42a6-9326-9dc00fcd0d2b" />
+
+## Organs <br>
+Box modeled in Houdini and copied & transformed.
+<img width="826" height="629" alt="image" src="https://github.com/user-attachments/assets/683b9855-9f64-4cc5-a8aa-7fa3b7f8c978" />
+
+## Tentacles <br>
+Learned about hair simulation from this video: https://www.youtube.com/watch?v=LN4XXaHQkmU 
+<img width="1194" height="665" alt="image" src="https://github.com/user-attachments/assets/26cc9101-8e66-4b76-a8d4-6bc19a2f9839" />
 
 ---
-
-Here are some SideFX docs that you might find helpful:
-
-[Geometry Nodes Documentation](https://www.sidefx.com/docs/houdini/nodes/sop/index.html)
-
-[VEX Documentation](https://www.sidefx.com/docs/houdini/vex/functions/index.html)
-
-## Bell and Arms
-Follow along to the videos to create the bell and arms of the jellyfish. Although I provide the values I used to create my jellyfish, you're heavily encouraged to play around and customize the setup to your liking! 
-
-[Jellyfish Bell Setup Video](https://www.youtube.com/watch?v=J3X8BB0yNRE)
-
-[Jellyfish Arms Setup Video](https://www.youtube.com/watch?v=A_oNXqx8XH4)
-
-## Veins
-In order to create the veins for the jellyfish, you'll make use of the "Find Shortest Path" node. The Dungeon Corridor example in the Houdini Playground is a helpful reference for using this node. Here is some rough guidance for how to approach making the veins:
-
-Remesh the jellyfish into triangles (otherwise you'll end up with very square looking veins)
-
-<img width="300" alt="Remesh" src="/assets/Remesh.png">
-
-Use the shortest path node to generate veins ([here](https://www.sidefx.com/docs/houdini/nodes/sop/findshortestpath.html) are the docs for the Find Shortest Path node)
-
-<img width="300" alt="ShortestPath" src="/assets/ShortestPath.png">
-
-Smooth out the veins for a more organic look. You might find yourself needing the "resample" and "fuse" nodes in addition to the "smooth" node (and remember, the [docs](https://www.sidefx.com/docs/houdini/nodes/sop/index.html) are a great resource if you're confused about what a node does or how to use it)
-
-<img width="300" alt="ResampleFuseSmooth" src="/assets/ResampleFuseSmooth.png">
-
-Use a "sweep" node to give the veins width
-
-<img width="300" alt="Sweep" src="/assets/Sweep.png">
-
-Lastly, stick the veins to the bell's animation using the "Point Deform" node that we used on the arms. The final result should look something like this:
-
-<img width="300" alt="VeinsGif" src="/assets/VeinsGif.gif">
-
-## Organs
-Next, create organs for your jellyfish. You can approach this any way you'd like! The final result should look something like this:
-
-<img width="300" alt="Organs" src="/assets/Organs.png">
-
-
-## Tentacles
-When you're working on Houdini projects in the future, you usually won't be able to find tutorials for exactly what you're trying to do. Instead, you'll need to be able to take semi-related tutorials and apply the relevant techniques to your projects. This exercise is designed to give you some experience with that.
-
-Your goal is to create tentacles that look like this for your jellyfish:
-
-<img width="300" alt="TentaclesGif" src="/assets/TentaclesGif.gif">
-
-[This video](https://www.youtube.com/watch?v=LN4XXaHQkmU) demonstrates how to simulate hairs to create renders like this:
-
-<img width="300" alt="HairRender3" src="/assets/HairRender1.png">
-<img width="300" alt="HairRender2" src="/assets/HairRender2.png">
-<img width="300" alt="HairRender1" src="/assets/HairRender3.png">
-
-Your task is to watch the video and extract the applicable information to make the tentacles! (also, just a heads up, the second half of the tutorial is all irrelevant rendering stuff in C4D, so you only need to watch the first 12 minutes or so).
 
 ## Houdini FAQ
 [File Cache Node](https://www.youtube.com/watch?v=00s9YWDWFs0) - How do I use the File Cache node? Where does it save and how do versions work?
