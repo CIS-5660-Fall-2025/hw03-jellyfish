@@ -3,6 +3,12 @@
 This project recreates a fully procedural, animated jellyfish in Houdini using modeling, VEX, and Vellum simulation techniques. Each part of the jellyfish (bell, arms, veins, organs, tentacles) is built in a modular and procedural way so it can adapt to animation and deformation. The project expands on techniques with deeper problem-solving and custom setups.
 
 ---
+
+
+
+https://github.com/user-attachments/assets/668bbf48-c064-4c9f-835a-bd0d09eb85d7
+
+
 ![](orga.png)
 ## ✅ Bell (Main Body)
 - Created the basic bell shape following the provided tutorial.
