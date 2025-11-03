@@ -1,5 +1,7 @@
 # Procedural Jellyfish
 
+forgot to mention, but I used a late day for this assignment with permission from Rui! :)
+
 ## Bell
 <img width="1188" height="799" alt="image" src="https://github.com/user-attachments/assets/8a673013-7b6b-4cbc-aea5-1857f2b22f49" />
 
