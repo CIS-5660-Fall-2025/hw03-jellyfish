@@ -1,85 +1,38 @@
 # Procedural Jellyfish
 
-## Project Overview
-In this homework, you'll create a procedural jellyfish using Houdini. This will give you a chance to dig into procedural modeling, as well as some simulation. Here is a breakdown of the different jellyfish parts you'll be putting together:
+forgot to mention, but I used a late day for this assignment with permission from Rui! :)
 
-<img height="500" alt="Jellyfish Parts" src="/assets/JellyfishParts.png">
+## Bell
+<img width="1188" height="799" alt="image" src="https://github.com/user-attachments/assets/8a673013-7b6b-4cbc-aea5-1857f2b22f49" />
 
----
+<img width="376" height="778" alt="image" src="https://github.com/user-attachments/assets/908dfc13-f165-489e-9b1e-1e5ef4d6a9ff" />
 
-Here are some SideFX docs that you might find helpful:
-
-[Geometry Nodes Documentation](https://www.sidefx.com/docs/houdini/nodes/sop/index.html)
-
-[VEX Documentation](https://www.sidefx.com/docs/houdini/vex/functions/index.html)
-
-## Bell and Arms
-Follow along to the videos to create the bell and arms of the jellyfish. Although I provide the values I used to create my jellyfish, you're heavily encouraged to play around and customize the setup to your liking! 
-
-[Jellyfish Bell Setup Video](https://www.youtube.com/watch?v=J3X8BB0yNRE)
-
-[Jellyfish Arms Setup Video](https://www.youtube.com/watch?v=A_oNXqx8XH4)
+Followed Elyssa's video demo to create this.
 
 ## Veins
-In order to create the veins for the jellyfish, you'll make use of the "Find Shortest Path" node. The Dungeon Corridor example in the Houdini Playground is a helpful reference for using this node. Here is some rough guidance for how to approach making the veins:
+<img width="802" height="457" alt="image" src="https://github.com/user-attachments/assets/015ba6fb-2b16-4b31-89f7-cac7e1c7db09" />
 
-Remesh the jellyfish into triangles (otherwise you'll end up with very square looking veins)
+<img width="271" height="838" alt="image" src="https://github.com/user-attachments/assets/a79125df-f143-413a-a722-fcbbeba91c7c" />
 
-<img width="300" alt="Remesh" src="/assets/Remesh.png">
+To animate, used time shifts and point deform based on Elyssa's arm animation demo.  Added another time shift earlier on to preserve the first frame of vein structure.
 
-Use the shortest path node to generate veins ([here](https://www.sidefx.com/docs/houdini/nodes/sop/findshortestpath.html) are the docs for the Find Shortest Path node)
+## Arms
+<img width="606" height="805" alt="image" src="https://github.com/user-attachments/assets/c4282679-c791-4d2c-af6a-b5aed0ed0a73" />
 
-<img width="300" alt="ShortestPath" src="/assets/ShortestPath.png">
+<img width="240" height="819" alt="image" src="https://github.com/user-attachments/assets/e0911c34-a22b-420b-9ca1-cca6a027df5a" />
 
-Smooth out the veins for a more organic look. You might find yourself needing the "resample" and "fuse" nodes in addition to the "smooth" node (and remember, the [docs](https://www.sidefx.com/docs/houdini/nodes/sop/index.html) are a great resource if you're confused about what a node does or how to use it)
-
-<img width="300" alt="ResampleFuseSmooth" src="/assets/ResampleFuseSmooth.png">
-
-Use a "sweep" node to give the veins width
-
-<img width="300" alt="Sweep" src="/assets/Sweep.png">
-
-Lastly, stick the veins to the bell's animation using the "Point Deform" node that we used on the arms. The final result should look something like this:
-
-<img width="300" alt="VeinsGif" src="/assets/VeinsGif.gif">
-
-## Organs
-Next, create organs for your jellyfish. You can approach this any way you'd like! The final result should look something like this:
-
-<img width="300" alt="Organs" src="/assets/Organs.png">
-
+Followed Elyssa's demo!
 
 ## Tentacles
-When you're working on Houdini projects in the future, you usually won't be able to find tutorials for exactly what you're trying to do. Instead, you'll need to be able to take semi-related tutorials and apply the relevant techniques to your projects. This exercise is designed to give you some experience with that.
+<img width="826" height="652" alt="image" src="https://github.com/user-attachments/assets/76874bf3-9acc-4f53-bb34-0ae5f1264120" />
 
-Your goal is to create tentacles that look like this for your jellyfish:
+<img width="267" height="814" alt="image" src="https://github.com/user-attachments/assets/ccccc925-45ab-4bd4-827c-48ff524c681b" />
 
-<img width="300" alt="TentaclesGif" src="/assets/TentaclesGif.gif">
+Inspiration from the vellum hair simulation demo; used point deform on the pin target points so the deformation would not mess up the tentacles themselves; added sweep node at end to avoid wacky geometry from deform.
 
-[This video](https://www.youtube.com/watch?v=LN4XXaHQkmU) demonstrates how to simulate hairs to create renders like this:
+## Organs
+<img width="556" height="483" alt="image" src="https://github.com/user-attachments/assets/05b789cd-5b5e-4ff5-9840-f81f7adb02a2" />
 
-<img width="300" alt="HairRender3" src="/assets/HairRender1.png">
-<img width="300" alt="HairRender2" src="/assets/HairRender2.png">
-<img width="300" alt="HairRender1" src="/assets/HairRender3.png">
+<img width="412" height="807" alt="image" src="https://github.com/user-attachments/assets/ce3a1d69-fc60-49fd-8ab9-87127dd5b4a6" />
 
-Your task is to watch the video and extract the applicable information to make the tentacles! (also, just a heads up, the second half of the tutorial is all irrelevant rendering stuff in C4D, so you only need to watch the first 12 minutes or so).
-
-## Houdini FAQ
-[File Cache Node](https://www.youtube.com/watch?v=00s9YWDWFs0) - How do I use the File Cache node? Where does it save and how do versions work?
-
-[Simulation Caching](https://www.youtube.com/watch?v=jwIuzB9FkX0) - Why is my timeline turning blue/orange? Why isn't my simulation updating even though I made changes?
-
-## (Optional) Extra Credit
-- Add another part to your jellyfish. This can be something real (ex: crown jellyfish and lions mane jellyfish have some pretty crazy features that might be fun to recreate) or whatever zany alien jellyfish addition you can imagine!
-- Refine one of the existing parts (ex: adding scalloped edges and dents/puckering to the bell of the jellyfish)
-- Render your jellyfish (a good place to start is watching [part 4](https://www.youtube.com/watch?v=1Ph-7ZpN5oY) and [part 5](https://www.youtube.com/watch?v=mCQPDf-bupY) of Entagma's Houdini in 5 Minutes series where they briefly cover rendering basics
-- Add some flair to your scene by adding a background (ex: coral or rock formations)
-## Submission
-- Fork this repository
-- Update your README
-    - Please delete the assignment README text
-    - A description of your project
-    - A video of your animated jellyfish ([video](https://www.youtube.com/watch?v=gXtDd1lPDmc) of how to save a video of your viewport out of Houdini)
-- Create a pull request to this repository
-- Submit your Houdini file to Canvas along with a link to your pull request
-(Don't upload your houdini files to github -- it's a pain to upload big/binary files. Just canvas is fine!)
+Started with a line; used bend, transform, and copy to create a star shape, then created tapered geometry using sweep.
